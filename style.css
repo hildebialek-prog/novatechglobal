@@ -1133,3 +1133,63 @@ figure.instagram-item img.insta-image {
 .product-card * {
     pointer-events: auto; /* nội dung vẫn hover bình thường */
 }
+
+.dropdown-custom {
+  position: relative;
+}
+
+.dropdown-menu-custom {
+  display: none;
+  position: absolute;
+  left: 50%;
+  top: 40px; /* Điều chỉnh phù hợp với chiều cao menu bar */
+  transform: translateX(-50%);
+  min-width: 280px;
+  background: #fff;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  border-radius: 12px;
+  padding: 18px 18px;
+  z-index: 200;
+}
+
+.dropdown-custom:hover .dropdown-menu-custom {
+  display: block;
+}
+
+.dropdown-header {
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 18px;
+  color: #222;
+}
+
+.dropdown-item {
+  display: block;
+  color: #868686;
+  font-size: 14px;
+  margin-bottom: 12px;
+  text-decoration: none;
+  transition: color 0.18s;
+  padding-left: 2px;
+}
+
+.dropdown-item:hover {
+  color: #72AEC8;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+  .dropdown-menu-custom {
+    min-width: 95vw;
+    left: 0;
+    transform: none;
+    padding: 17px 9px;
+  }
+  .dropdown-header {
+    font-size: 14px;
+  }
+  .dropdown-item {
+    font-size: 12px;
+    margin-bottom: 8px;
+  }
+}
