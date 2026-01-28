@@ -648,5 +648,19 @@ const PRODUCTS = [
     "images/house/29.3.jpg"
   ],
   desc: "Simplify your laundry with this mini portable clothes dryer featuring a timer function and included dry bag. Designed for light clothes, underwear, and baby clothes, it’s perfect for travel, apartments, RVs, and dorms. Multiple compact dryers make it easy to keep your garments fresh and dry wherever you are."
+},
+{
+  id: 53,
+  category: "computer",
+  name: "Wifi bluetooth smart pill dispenser 28 grid daily Pill organizer Premium Locking Automatic pill box",
+  img: "images/computer/13.jpg",
+  imgs: [
+    "images/computer/13.jpg",
+    "images/computer/13.1.jpg",
+    "images/computer/13.2.jpg",
+    "images/computer/13.3.jpg",
+    "images/computer/13.4.jpg",
+  ],
+  desc: "The WiFi Bluetooth Smart Pill Dispenser offers a convenient and reliable way to manage your daily medication schedule. Featuring 28 individual compartments and an intelligent locking system, it reminds you when it’s time to take your pills through smart app notifications. Ideal for seniors, patients, or busy individuals, this premium automatic pill box ensures medication accuracy, safety, and peace of mind anytime, anywhere.<br><br>Available models:<br>- SPD615<br>- SPD616<br>- SPD617<br>- SPD618<br>- SPD619"
 }
 ]

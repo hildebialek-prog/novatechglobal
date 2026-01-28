@@ -254,7 +254,9 @@
           </div>
         </div>
       </div>
-    </section>x
+    </section>
+  <section id="mobile-products" class="product-store position-relative padding-large no-padding-top">
+    </section>
 <section id="mobile-products" class="product-store position-relative padding-large no-padding-top">
     <div class="container">
       <div class="row">
@@ -612,6 +614,9 @@
       autoplay: {
         delay: 4000,
       },
+      touchStartPreventDefault: false,
+      preventClicks: false,            // Cho phép click bên trong slide
+      preventClicksPropagation: false, // Click không bị chặn bởi Swiper
     });
   </script>
     <script type="text/javascript" src="js/bootstrap.bundle.min.js"></script>
